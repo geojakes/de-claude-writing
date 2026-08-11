@@ -53,10 +53,14 @@ regulatory text, anything a person follows step by step under pressure.
 (one idea per sentence, active voice, approved meanings, no noun stacks) but
 allow ordinary connective prose and a wider vocabulary.** READMEs, design docs,
 architecture notes, release notes, incident write-ups, technical blog posts,
-support replies, work email.
+support replies, work email. Read `references/composition.md` alongside the
+core discipline below — it supplies what STE does not: paragraph construction,
+parallelism, modifier placement, and emphasis.
 
 **Spirit only — write plainly, drop the vocabulary restrictions.** Persuasive
 writing, narrative, marketing, personal correspondence, creative work.
+`references/composition.md` governs here; the STE rules apply only as background
+hygiene.
 
 If you cannot tell which register applies, look at the consequence of a
 misreading. High consequence pushes toward full STE. When it is genuinely
@@ -69,6 +73,11 @@ These carry most of the value. The full ruleset is in
 `references/writing-rules.md` — read it when you are writing procedures or
 safety text, when the user asks for a compliance-grade rewrite, or when you need
 to cite a specific rule.
+
+Two of them are register-dependent. **The length caps are hard limits in full
+STE and guidance elsewhere**, and **the ban on metaphor and idiom holds in full
+STE, relaxes in the middle register, and lifts in spirit-only.** Everything else
+below applies at every register.
 
 **One idea per sentence.** In procedures, one instruction per sentence. Two
 actions share a sentence only when they must happen at the same time.
@@ -159,6 +168,13 @@ survive a first draft:
 - A passive sentence in a procedure
 - A step whose condition arrives after its action
 
+Outside full STE, add these three. They catch what the length and vocabulary
+checks miss; `references/composition.md` has the longer list.
+
+- A paragraph whose point is not in its first sentence
+- Coordinate ideas in mismatched grammatical form
+- Three or more consecutive loose sentences strung together with `and` or `so`
+
 Fix them silently. Do not narrate the check to the user.
 
 ## References
@@ -174,6 +190,10 @@ Fix them silently. Do not narrate the check to the user.
   technical nouns, and patterns for error messages, API reference, release
   notes, runbooks, and commit messages. Read this whenever the subject is
   software.
+- `references/composition.md` — composition for the registers STE does not
+  cover: paragraph construction, parallelism, modifier placement, emphasis, and
+  restraint, plus the four places this conflicts with STE and how register
+  resolves each. Read this for anything outside full STE.
 
 ## A note on the source
 

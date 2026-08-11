@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Writing and editing plugins for Claude Code.",
-    "version": "0.1.0"
+    "version": "0.2.0"
   },
   "plugins": [
     {
       "name": "de-claude-writing",
       "source": "./",
-      "description": "Write and rewrite text in ASD-STE100 Simplified Technical English: one idea per sentence, active voice, and a controlled vocabulary where each word has one meaning.",
-      "version": "0.1.0",
+      "description": "Write and rewrite text in ASD-STE100 Simplified Technical English for procedures and reference material, and in plain, well-composed prose everywhere else. Calibrates to the register before it writes.",
+      "version": "0.2.0",
       "author": {
         "name": "geojakes"
       },
@@ -27,7 +27,10 @@
         "ste",
         "asd-ste100",
         "plain-language",
-        "documentation"
+        "documentation",
+        "prose-style",
+        "elements-of-style",
+        "composition"
       ]
     }
   ]

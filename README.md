@@ -38,6 +38,17 @@ standard to apply:
 A wedding toast in full STE reads like a maintenance manual. The calibration
 step prevents that.
 
+The bottom two registers then route to a second track. STE is built for
+unambiguity under pressure and says almost nothing about whether prose is any
+good, so a README or a design doc needs guidance the standard does not supply:
+how to build a paragraph, where to put the emphasis, how to keep a modifier
+attached to the thing it modifies. That track draws on the composition
+tradition of Strunk's *Elements of Style*, restated in its own words, with the
+parts that later linguistic work discredited marked as such rather than
+repeated. Where the two traditions genuinely conflict — varied wording against
+one-name-per-thing, "omit needless words" against "do not drop words" — the
+register decides, and the plugin says which wins.
+
 ## Contents
 
 ```
@@ -51,6 +62,7 @@ skills/
       writing-rules.md        The full ruleset, in the standard's nine sections
       dictionary.md           Approved-word conventions and the substitution table
       software-english.md     STE for software: error messages, API reference, runbooks
+      composition.md          Paragraphs, parallelism, emphasis, and the STE conflicts
 ```
 
 Claude reads `SKILL.md` first and loads a reference file only when the work
@@ -63,6 +75,12 @@ and supplies it free from asd-ste100.org. This plugin states the rules in its
 own words and supplies its own working vocabulary. It does not reproduce the
 text of the standard or its approved dictionary. For audit or certification
 work, cite the official specification.
+
+William Strunk Jr. published *The Elements of Style* in 1918, and that edition
+is in the public domain. The editions E. B. White revised from 1959 onward
+remain under copyright. `composition.md` reproduces neither, and is not a
+faithful summary of either — it keeps the principles that hold up and marks the
+prohibitions that turned out to be folklore.
 
 ## License
 
