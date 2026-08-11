@@ -1,0 +1,34 @@
+{
+  "name": "de-claude-writing",
+  "owner": {
+    "name": "geojakes",
+    "url": "https://github.com/geojakes"
+  },
+  "metadata": {
+    "description": "Writing and editing plugins for Claude Code.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "de-claude-writing",
+      "source": "./",
+      "description": "Write and rewrite text in ASD-STE100 Simplified Technical English: one idea per sentence, active voice, and a controlled vocabulary where each word has one meaning.",
+      "version": "0.1.0",
+      "author": {
+        "name": "geojakes"
+      },
+      "homepage": "https://github.com/geojakes/de-claude-writing",
+      "license": "MIT",
+      "keywords": [
+        "writing",
+        "editing",
+        "technical-writing",
+        "simplified-technical-english",
+        "ste",
+        "asd-ste100",
+        "plain-language",
+        "documentation"
+      ]
+    }
+  ]
+}
